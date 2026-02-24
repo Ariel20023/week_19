@@ -1,0 +1,6 @@
+pillow
+pytesseract
+confluent_kafka
+requests
+fastapi
+uvicorn
